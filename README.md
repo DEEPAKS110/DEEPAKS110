@@ -1,122 +1,78 @@
-# 👋 Hi, I'm Deepak S!
+<div align="center">
 
-### 💻 Full Stack Developer | Junior Data Analyst | AI & Data Science Student
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:2563EB,100:06B6D4&height=220&section=header&text=Deepak%20S&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Data%20Analyst%20%7C%20AI%26DS%20Student&descAlignY=60&descSize=17" alt="Deepak S — Full Stack Developer, Data Analyst, and AI & Data Science student" width="100%" />
 
-<img align="right" alt="Coding animation" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<a href="https://www.linkedin.com/in/deepak-s-1605ba322/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/DEEPAKS110"><img src="https://img.shields.io/badge/GitHub-DEEPAKS110-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+<img src="https://komarev.com/ghpvc/?username=DEEPAKS110&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
 
-🎓 B.Tech in Artificial Intelligence and Data Science at Dhanalakshmi Srinivasan Engineering College.
+</div>
 
-- 🔭 Building real-world applications and data-driven solutions.
-- 🌱 Currently learning Full Stack Development, AI, and advanced Python.
-- 💡 Interested in Software Engineering, Data Analytics, and Generative AI.
-- 👯 Open to collaborating on innovative software and AI projects.
-- 💬 Ask me about Python, SQL, Data Analytics, and Web Development.
-- 🎯 Goal: To become a skilled Software Engineer and AI Scientist.
-- ⚡ Fun fact: I believe in smart work, continuous learning, and practical experience.
+## Hey, I'm Deepak 👋
 
----
+I'm pursuing a **B.Tech in Artificial Intelligence and Data Science** at Dhanalakshmi Srinivasan Engineering College. I enjoy building practical web applications and using data to uncover useful insights—from interactive dashboards to AI-focused projects.
 
-### 🌐 Connect With Me
+- 🔭 Exploring full-stack development, data analytics, and applied AI
+- 🌱 Learning by building and improving real-world projects
+- 🤝 Open to collaborating on thoughtful software and data projects
+- 💬 Ask me about Python, SQL, analytics, and web development
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/deepak-s-1605ba322/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-  <a href="https://github.com/DEEPAKS110" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
-  </a>
-</p>
-
----
-
-### 💻 Languages & Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,bootstrap,mysql" alt="Python, Java, JavaScript, HTML, CSS, Bootstrap, and MySQL" />
-</p>
-
-### 🛠️ Tools & Platforms
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,github,git,jupyter,visualstudio" alt="VS Code, GitHub, Git, Jupyter, and Visual Studio" />
-</p>
-
-**Data Analytics & AI Tools**
-
-- Python, NumPy, Pandas
-- Power BI
-- Jupyter Notebook
-- MySQL
-- Generative AI
-
----
-
-### 🚀 Featured Projects
+## Featured projects
 
 <table>
   <tr>
-    <td width="50%">
-      <h3>🛡️ <a href="https://github.com/DEEPAKS110/civic-shield-AI-">Civic Shield AI</a></h3>
-      <p>AI-powered civic complaint management concept for reporting potholes, streetlight issues, and water leakage with complaint status monitoring.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DEEPAKS110/civic-shield-AI-">🛡️ Civic Shield AI</a></h3>
+      <p>A civic-issue reporting concept for submitting local problems and tracking their status, built with a modern web stack.</p>
     </td>
-    <td width="50%">
-      <h3>🎓 <a href="https://github.com/DEEPAKS110/Student-management-system-">Student Database Management System</a></h3>
-      <p>A Python and MySQL-based application for managing student records, performing CRUD operations, and filtering academic performance.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DEEPAKS110/Career-Guidance-System-">🧭 Career Guidance System</a></h3>
+      <p>An AI-focused project exploring personalized career and education recommendations.</p>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3>🤖 <a href="https://github.com/DEEPAKS110/Career-Guidance-System-">AI-Based Career Guidance System</a></h3>
-      <p>A Generative AI-based project that provides career, higher education, and job recommendations based on resumes, skills, and interests.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DEEPAKS110/Interactive-Sales-Analytics-Dashboard-KFC-">📊 Sales Analytics Dashboard</a></h3>
+      <p>An interactive business dashboard built with HTML, CSS, JavaScript, and Chart.js.</p>
     </td>
-    <td width="50%">
-      <h3>📊 Customer Churn Analysis</h3>
-      <p>A data analytics project involving data cleaning, preprocessing, and customer churn insights using Python, Pandas, NumPy, and Excel.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DEEPAKS110/project-no-8-.Titanic-Survival-Analysis">🚢 Titanic Survival Analysis</a></h3>
+      <p>A Jupyter Notebook project exploring the Titanic dataset through data analysis.</p>
     </td>
   </tr>
 </table>
 
----
+## Tech stack
 
-### 💼 Internship Experience
+<div align="center">
 
-- **Data Analyst Intern** – Retex Solution
-- **Full Stack Developer Intern** – Retex Solution
-- **Full Stack Developer Intern** – THIRANEX
-- **Web Full Stack Virtual Intern** – EduSkills
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,bootstrap,mysql,git,github,vscode,jupyter" alt="Python, Java, JavaScript, HTML, CSS, Bootstrap, MySQL, Git, GitHub, VS Code, and Jupyter" />
 
----
+</div>
 
-### 📊 GitHub Statistics & Status
+**Data & analytics:** NumPy · Pandas · Power BI · Excel · Jupyter Notebook  
+**Currently exploring:** Generative AI · full-stack application development
 
-**Most-used language across my public projects:** Jupyter Notebook
+## Experience
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DEEPAKS110&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Deepak's GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEEPAKS110&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages" />
-</p>
+- **Data Analyst Intern** — Retex Solution
+- **Full Stack Developer Intern** — Retex Solution
+- **Full Stack Developer Intern** — THIRANEX
+- **Web Full Stack Virtual Intern** — EduSkills
 
-### 🔥 GitHub Contribution Streak
+## GitHub at a glance
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=DEEPAKS110&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+<div align="center">
 
-### 📈 GitHub Work & Contribution Graph
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=DEEPAKS110&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEEPAKS110&layout=compact&hide_border=true&theme=tokyonight" alt="Most-used languages" />
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DEEPAKS110&theme=tokyo-night&hide_border=true" width="100%" alt="Graph of my GitHub contribution activity over time" />
-</p>
+<img src="https://streak-stats.demolab.com?user=DEEPAKS110&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
----
+</div>
 
-### 👀 Profile Visitors
+<div align="center">
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=DEEPAKS110&label=Profile%20Views&color=7AA2F7&style=for-the-badge&initialCount=45" alt="Profile views, starting at 45" />
-</p>
+### Keep learning. Keep building. Keep improving. 🚀
 
----
-
-<h3 align="center">💙 Thanks for visiting my profile!</h3>
-<p align="center"><strong>Keep Learning | Keep Building | Keep Growing 🚀</strong></p>
+</div>
