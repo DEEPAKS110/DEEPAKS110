@@ -87,7 +87,9 @@
 
 ---
 
-### 📊 GitHub Statistics
+### 📊 GitHub Statistics & Status
+
+**Most-used language across my public projects:** Jupyter Notebook
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DEEPAKS110&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Deepak's GitHub statistics" />
@@ -100,10 +102,10 @@
   <img src="https://streak-stats.demolab.com?user=DEEPAKS110&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
-### 📈 Contribution Graph
+### 📈 GitHub Work & Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DEEPAKS110&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DEEPAKS110&theme=tokyo-night&hide_border=true" width="100%" alt="Graph of my GitHub contribution activity over time" />
 </p>
 
 ---
@@ -111,7 +113,7 @@
 ### 👀 Profile Visitors
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=DEEPAKS110&label=Profile%20Views&color=7AA2F7&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=DEEPAKS110&label=Profile%20Views&color=7AA2F7&style=for-the-badge&initialCount=45" alt="Profile views, starting at 45" />
 </p>
 
 ---
