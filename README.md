@@ -140,8 +140,3 @@ I'm a **B.Tech student in Artificial Intelligence and Data Science** at Dhanalak
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:2563EB,100:06B6D4&height=120&section=footer" width="100%" alt="" />
 
 </div>
-<a href="https://www.linkedin.com/in/deepak-s-1605ba322/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-<a href="https://github.com/DEEPAKS110"><img src="https://img.shields.io/badge/GitHub-DEEPAKS110-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-<img src="https://komarev.com/ghpvc/?username=DEEPAKS110&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
-
-</div>
