@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Deepak S — Full Stack Developer, Data Analyst, AI & Data Science student" width="100%" />
+<img src="assets/header.svg" alt="Deepak S — Full Stack Developer, Data Analyst, AI & Data Science student" width="300%" />
 
 <br/>
 
