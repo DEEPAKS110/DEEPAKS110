@@ -1,7 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:2563EB,100:06B6D4&height=220&section=header&text=Deepak%20S&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Data%20Analyst%20%7C%20AI%26DS%20Student&descAlignY=60&descSize=17" alt="Deepak S — Full Stack Developer, Data Analyst, and AI & Data Science student" width="100%" />
-<div align="center">
+<img src="assets/header.svg" alt="Deepak S — Full Stack Developer, Data Analyst, AI & Data Science student" width="100%" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/deepak-s-1605ba322/"> ... your badges ...
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,45:2563EB,100:06B6D4&height=240&section=header&text=Deepak%20S&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20Data%20Analyst%20%7C%20AI%20%26%20DS%20Student&descAlignY=60&descSize=17" alt="Deepak S — Full Stack Developer, Data Analyst, AI & Data Science student" width="100%" />
 
