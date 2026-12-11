@@ -32,6 +32,16 @@ I'm a **B.Tech student in Artificial Intelligence and Data Science** at Dhanalak
 
 ---
 
+## 📄 Resume
+
+<div align="center">
+
+[![Download Resume](https://img.shields.io/badge/Download-Resume-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./DEEPAK_S.pdf)
+
+</div>
+
+---
+
 ## 🚀 Featured projects
 
 <table>
