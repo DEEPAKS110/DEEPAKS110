@@ -116,7 +116,5 @@
 
 ---
 
-<p align="center">
-  ### 💙 Thanks for visiting my profile!<br />
-  <strong>Keep Learning | Keep Building | Keep Growing 🚀</strong>
-</p>
+<h3 align="center">💙 Thanks for visiting my profile!</h3>
+<p align="center"><strong>Keep Learning | Keep Building | Keep Growing 🚀</strong></p>
